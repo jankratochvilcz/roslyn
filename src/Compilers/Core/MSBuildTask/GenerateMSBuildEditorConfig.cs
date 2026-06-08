@@ -37,6 +37,7 @@ namespace Microsoft.CodeAnalysis.BuildTasks
     /// The Microsoft.Managed.Core.targets calls this task with the collected results of the <c>AnalyzerProperty</c> and 
     /// <c>AnalyzerItemMetadata</c> item groups. 
     /// </remarks>
+    [Microsoft.Build.Framework.MSBuildMultiThreadableTask]
     public sealed class GenerateMSBuildEditorConfig : Task
     {
         /// <remarks>
