@@ -13,6 +13,7 @@ namespace Microsoft.CodeAnalysis.BuildTasks
     /// By default, this task copies the source over to the destination. 
     /// But if we're able to check that they are identical, the destination is left untouched.
     /// </summary>
+    [Microsoft.Build.Framework.MSBuildMultiThreadableTask]
     public sealed class CopyRefAssembly : Task
     {
         [Required]
